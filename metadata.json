@@ -1,0 +1,6 @@
+{
+  "name": "GTA OLİPSTAN",
+  "description": "Olipli Şehri'nde geçen, gerçekçi 3D açık dünya, araç sürüşü, havalimanı uçuşları, banka ve yaşam simülasyonu oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
